@@ -1947,7 +1947,9 @@ def get_base_layout(**kwargs):
                                                         id="country-group",
                                                         options=[
                                                             {"label": "All ECA countries", "value": "all"},
+                                                            {"label": "UNICEF ECAMENA programme countries", "value": "all_cpd"},
                                                             {"label": "UNICEF ECA programme countries", "value": "unicef"},
+                                                            {"label": "UNICEF MENA programme countries", "value": "mena"},
                                                             {"label": "EU countries", "value": "eu"},
                                                             {"label": "EU enlargement countries", "value": "eu_enlargement"},
                                                             {"label": "EU + EU enlargement countries", "value": "eu + enlargement"},
@@ -1957,8 +1959,6 @@ def get_base_layout(**kwargs):
                                                             {"label": "Central Asian countries", "value": "central_asia"},
                                                             {"label": "Eastern European countries", "value": "eastern_europe"},
                                                             {"label": "Western European countries", "value": "western_europe"},
-                                                            {"label": "MENA countries", "value": "mena"},
-                                                            {"label": "UNICEF ECAMENA programme countries", "value": "all_cpd"},
                                                             {"label": "Gulf Cooperation Council countries", "value": "gcc"}
                                                         ],
                                                         value="all",
